@@ -3,20 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Governance and Limitations · DAELIX AI</title>
-<meta name="description" content="The standard DAELIX AI installs against. What the system is permitted to do, where it stops, how it is corrected, and what it is not for. Published before purchase.">
+<title>Governance · DAELIX AI</title>
+<meta name="description" content="The commitments DAELIX AI makes on every installation: what stays with a person, how work is checked, how your data is handled and how you can stop it.">
 <link rel="canonical" href="https://daelixai.com/governance.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DAELIX AI">
 <meta property="og:url" content="https://daelixai.com/governance.html">
-<meta property="og:title" content="Governance and Limitations · DAELIX AI">
-<meta property="og:description" content="The standard we install against. Published before purchase, not after.">
+<meta property="og:title" content="Governance · DAELIX AI">
+<meta property="og:description" content="The commitments DAELIX AI makes on every installation: what stays with a person, how work is checked, how your data is handled and how you can stop it.">
 <meta property="og:image" content="https://daelixai.com/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=IBM+Plex+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -66,11 +64,104 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
   .lawrow{grid-template-columns:1fr;gap:10px}
   .fin{justify-content:flex-start;gap:10px}
 }
+.masthead{font-size:clamp(27px,3.4vw,42px) !important;line-height:1.06 !important;letter-spacing:-.012em !important;max-width:16ch}
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-flow:column;gap:0;border:1px solid #1a1a1a;margin-top:10px}
+.ladder.l5{grid-template-rows:repeat(5,auto)}
+.ladder.l7{grid-template-rows:repeat(7,auto)}
+.tier{display:contents}
+.tier:not(:first-child) .th,.tier:not(:first-child) .row{border-left:1px solid #e6e6e6}
+.th{padding:16px 18px;border-bottom:1px solid #1a1a1a;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#000;line-height:1.7}
+.th span{display:block;font-size:9px;letter-spacing:.14em;color:#9a9a9a}
+.row{padding:16px 18px;border-bottom:1px solid #e6e6e6}
+.ladder .tier .row:last-child{border-bottom:none}
+.k{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.22em;color:#9a9a9a;margin-bottom:8px}
+.v{font-size:14.5px;line-height:1.6;color:#242424;font-weight:330}
+.v b{display:block;font-weight:700;color:#000;font-size:16px;margin-bottom:2px}
+@media (max-width:760px){
+  .ladder,.ladder.l5,.ladder.l7{display:block}
+  .tier{display:block;border-top:1px solid #1a1a1a}
+  .tier:first-child{border-top:none}
+  .tier:not(:first-child) .th,.tier:not(:first-child) .row{border-left:none}
+  .ladder .tier .row:last-child{border-bottom:none}
+}
 @media (max-width:560px){.kicker,.secnum,.fin,.ver,.lawcode,.th,.k{font-size:11px}.th span{font-size:10px}.fin a{display:inline-block;padding:7px 0}}
+
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
+.btn{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.22em;padding:15px 24px;border:1px solid #000;background:#000;color:#fff;transition:all .2s;cursor:pointer;display:inline-block}
+.btn:hover{background:#fff;color:#000}
+.btn.alt{background:#fff;color:#000;border-color:#d2d2d2}
+.btn.alt:hover{border-color:#000}
+.note{margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;color:#606060;line-height:2}
+.f{border-top:1px solid #1a1a1a;margin-top:34px;max-width:640px}
+.f .fld{border-bottom:1px solid #e6e6e6;padding:6px 0}
+.f label{display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#707070;padding:14px 0 0}
+.f input,.f textarea{width:100%;background:none;border:none;outline:none;color:#000;font-family:'Archivo',sans-serif;font-size:16px;padding:10px 0 16px;font-weight:400}
+.f textarea{min-height:96px;resize:vertical}
+.f .btn{margin-top:30px}
+.fine{margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.2em;color:#8a8a8a;line-height:2}
+.fine a{color:#4a4a4a;border-bottom:1px solid #d5d5d5}
+#callerr,#callok{display:none}
+#callerr{margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;color:#4a4a4a;line-height:2}
+#callok{border-top:1px solid #1a1a1a;margin-top:34px;padding-top:30px;font-size:16.5px;line-height:1.76;color:#1c1c1c;font-weight:350;max-width:640px}
+.hp{position:absolute;left:-9999px}
+@media (max-width:560px){.btn{flex:1 1 100%;text-align:center}.note,.fine,.f label,#callerr{font-size:11px}}
+
+.pt{width:100%;border-collapse:collapse;border:1px solid #1a1a1a;margin-top:30px}
+.pt th{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.24em;color:#000;font-weight:400;text-align:left;padding:16px 18px;border-bottom:1px solid #1a1a1a;background:#fafafa}
+.pt td{padding:18px;border-bottom:1px solid #e6e6e6;vertical-align:top;font-size:14.5px;line-height:1.6;color:#242424;font-weight:330}
+.pt td b{display:block;font-weight:700;color:#000;font-size:16px;margin-bottom:3px}
+.pt td.p{font-weight:600;color:#000;white-space:nowrap;font-size:15.5px}
+.pt tr.lead td{background:#0a0a0a;color:#e8e8e8}
+.pt tr.lead td b,.pt tr.lead td.p{color:#fff}
+.pt .sz{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.18em;color:#8a8a8a;display:block;margin-top:4px}
+.ticks{margin-top:22px;max-width:640px;list-style:none}
+.ticks li{font-size:16px;line-height:1.7;color:#242424;font-weight:330;padding:10px 0 10px 26px;border-bottom:1px solid #eee;position:relative}
+.ticks li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:1px;background:#000}
+@media (max-width:760px){.pt th,.pt td{padding:13px 12px}.pt td.p{white-space:normal}}
+
+.herotop{max-width:1240px;margin:0 auto;padding:0 34px}
+.hero.split{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(36px,4.5vw,72px);align-items:center;padding:140px 0 80px}
+.hero.split .standfirst{font-size:17px;line-height:1.7;margin-top:28px}
+.hero.split .btns{margin-top:32px}
+.gate{margin:0;min-width:0}
+.gateview{position:relative;height:clamp(330px,46vh,440px)}
+.gateview canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gline{font-size:19px;line-height:1.45;font-weight:500;color:#000;margin:22px 0 16px}
+.gsw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #000}
+.gsw button{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;line-height:1.45;min-height:52px;padding:9px 8px;background:#fff;color:#000;border:0;border-left:1px solid #000;cursor:pointer;transition:background .2s,color .2s}
+.gsw button:first-child{border-left:0}
+.gsw button:hover{background:#f3f3f3}
+.gsw button[aria-pressed=true]{background:#000;color:#fff}
+.gsw button:focus-visible{outline:2px solid #000;outline-offset:3px}
+.gsay{font-size:15.5px;line-height:1.6;color:#242424;font-weight:350;margin-top:14px;min-height:3.2em}
+@media (max-width:980px){.hero.split{grid-template-columns:minmax(0,1fr);padding:150px 0 70px;gap:44px}.gateview{height:330px}.gline{max-width:none}}
+@media (max-width:760px){.herotop{padding:0 20px}.hero.split{padding:120px 0 56px}.gateview{height:290px}}
+</style>
+<style>
+.wide{max-width:1240px;margin:0 auto;padding:0 34px}
+.big{font-size:clamp(34px,5.2vw,62px);line-height:1.04;letter-spacing:-.018em;max-width:15ch}
+.pledge{border-top:1px solid #000;margin-top:44px}
+.pledge div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,60px);padding:34px 0;border-bottom:1px solid #e0e0e0;align-items:baseline}
+.pledge h3{font-weight:500;font-stretch:108%;font-size:clamp(21px,2.3vw,28px);line-height:1.18;letter-spacing:-.008em;color:#000}
+.pledge p{font-size:16.5px;line-height:1.7;color:#242424;font-weight:350;max-width:56ch}
+.band{background:#0a0a0a;color:#fff;margin:90px 0;padding:clamp(56px,8vw,100px) 0}
+.band h2{color:#fff;max-width:24ch;font-size:clamp(25px,3.1vw,40px)}
+.band p{font-size:17px;line-height:1.75;color:#d8d8d8;font-weight:350;max-width:62ch;margin-top:24px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,80px)}
+.two h3{font-weight:500;font-size:20px;line-height:1.3;margin-bottom:12px}
+.two p{font-size:16.5px;line-height:1.75;color:#242424;font-weight:350;margin-bottom:14px}
+.doc section,.doc .sec{margin-bottom:86px}
+.paper{border-top:1px solid #000;padding:26px 0 34px}
+.paper h3{font-weight:500;font-size:clamp(19px,2vw,24px);line-height:1.25;max-width:34ch}
+.paper p{font-size:16.5px;line-height:1.7;color:#242424;font-weight:350;margin-top:12px;max-width:62ch}
+.paper a{border-bottom:1px solid #000}
+.dhero .big{font-size:clamp(32px,4.1vw,52px)}
+.dhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,4.5vw,72px);align-items:center;padding:150px 0 80px;border-bottom:1px solid #e6e6e6;margin-bottom:80px}
+@media (max-width:980px){.dhero{grid-template-columns:minmax(0,1fr);padding:130px 0 60px}}
+@media (max-width:760px){.wide{padding:0 20px}.pledge div,.two{grid-template-columns:minmax(0,1fr);gap:12px}.two{gap:34px}.pledge div{padding:28px 0}.band{margin:64px 0}}
 </style>
 </head>
-<body>
-
+<body class="doc">
 <nav>
   <a href="/" aria-label="DAELIX AI" style="display:flex;align-items:baseline;gap:2px">
     <svg viewBox="14 14 68 68" xmlns="http://www.w3.org/2000/svg" style="height:26px;width:auto;display:block;align-self:center">
@@ -80,100 +171,49 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
     </svg>
     <span style="font-weight:700;font-size:19px;letter-spacing:.14em">AELIX</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#606060;letter-spacing:.3em;margin-left:6px">AI</span>
   </a>
-  <a href="/" style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#606060" class="hov0">BACK</a>
+  <a href="/" style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#606060" class="hov0">HOME</a>
 </nav>
-
-<div class="wrap">
-  <div class="hero" data-rv>
-    <div class="kicker">DAELIX AI · GOVERNANCE AND LIMITATIONS</div>
-    <h1>The standard we install against.</h1>
-    <p class="standfirst">Automation is bought on trust and almost never sold with anything to inspect. This page is the inspection. It states what the system is permitted to do, where it stops, how it is corrected, and what it is not for. It is published before purchase, because a machine that cannot be examined before it is installed has no business being installed.</p>
-  </div>
-
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 01 · THE UNIT</div>
-  <h2>Nothing is delivered as a general assistant.</h2>
-  <div class="prose"><p>The unit is a cell: one workflow, one job, briefed against a written standard agreed before any work begins.</p>
-<p>Every cell has the same anatomy. A brief that states the job, the boundaries, the register and the exceptions. An orchestrator that assigns. Workers that each hold one task. A schema check on every output. A verifier that did not produce the work it is judging. A record of every action taken. A defined point at which the work leaves the machine.</p>
-<p><b>The brief is written first.</b> Where the brief is silent, the cell does not improvise. It halts and escalates. Silence is treated as an exception, never as permission.</p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 02 · THE GATES</div>
-  <h2>Some decisions are held before they are transferred.</h2>
-  <div class="prose"><p>Held by a named person by default, in every installation: pricing and discounts, refunds and credits, any commitment not already written in the brief, and anything the brief did not foresee.</p>
-<p>These are gates, not preferences. Each holds one class of decision and each is named to a role in the installation agreement, so that responsibility has an address rather than a policy. A gate moves only by written transfer, on recorded evidence, and returns to the person in one action. Some gates a client will never transfer. That is their decision and not our limit.</p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 03 · VERIFICATION</div>
-  <h2>Nothing verifies its own work.</h2>
-  <div class="prose"><p>Every output is examined by a separate process with no part in producing it, against the standard the brief sets.</p>
-<p>This is the load-bearing rule of the whole architecture. <b>A system that checks itself is a system that agrees with itself.</b></p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 04 · THE RECORD</div>
-  <h2>Every action is written down.</h2>
-  <div class="prose"><p>Every action a cell takes is written down: what was done, when, on what input, with what result, and where it stopped. The record is readable by the client without us, and it is handed over intact at the end of an installation.</p>
-<p>Trust here does not rest on our word. It rests on a document you can read on a Sunday without ringing anyone.</p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 05 · WHAT WE BUILD WITH</div>
-  <h2>The fault decides the instrument.</h2>
-  <div class="prose"><p>An audit does not produce a technology recommendation. It produces a description of where a business loses time, money and work, and each of those losses has a shape. Some are answered by a system that behaves identically on the thousandth run as the first. Some require judgement about language. Most require both, arranged in a particular order. We build to the shape of the fault. We do not arrive with a preferred tool and look for somewhere to use it.</p>
-<p>This company is not built on any single technology and does not depend on one. We build workflows that use language models where language is the problem, and workflows that use none at all where it is not. Both are delivered to the same standard. The client is not asked to care which, only that the fault closes and stays closed.</p>
-<p>The test is not whether a task looks technical. It is whether it repeats. <b>If it repeats, it can be bounded and measured.</b> Whether it can then be installed safely is precisely what the audit decides, and where it cannot, the audit says so and we do not build it.</p>
-<p>Where a model is used in a workflow, the provider and the jurisdiction of its processing are named to the client in advance, and identifying data is withheld from it wherever the work permits.</p>
-<p><b>We do not publish our construction methods. We publish the anatomy that every construction must satisfy, and that is what this page is.</b></p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 06 · DATA</div>
-  <h2>The narrowest access that allows the work.</h2>
-  <div class="prose"><p>We take access only to the systems named in the agreement, at the lowest permission that lets the work happen, revocable by the client at any moment and without notice to us.</p>
-<p>Retention is set per installation and stated in writing. Client data is never sold, and never used to build anything for another client. Where a named provider processes it to perform the work, that provider is disclosed in advance and bound by contract.</p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 07 · FAULT AND REPAIR</div>
-  <h2>Systems fail. What separates a serious installation from an unserious one is the minutes afterwards.</h2>
-  <div class="prose"><p>Faults are detected by the system wherever detection is possible, rather than waiting to be reported by the client. On detection the cell contains itself: the action halts or reverses, and the workflow stops rather than continuing in an unknown state. The incident is written to a register with what happened, what it touched, and what was changed.</p>
-<p>Then the part that matters. Every fix is examined for whether it is local or general. A local fault is repaired in that cell. A general fault is written into the brief and corrected in every cell of that class, everywhere, at once.</p>
-<p>This is the structural advantage over a human process and it is worth stating plainly. A person who makes an error on a Tuesday may make it again in March. <b>Once a shared fault is confirmed, the standard is corrected and every affected cell is retested before release.</b> The correction does not stay with the cell that failed. The system does not merely recover from a fault. It is changed by it, deliberately, and the change is recorded.</p>
-<p>Any installation can be halted by the client in one action, stopping every further action the cells would take.</p></div>
-</section>
-<div class="platewrap" data-rv><svg class="plate" viewBox="0 0 1360 470" xmlns="http://www.w3.org/2000/svg"><rect class="frame" x="10" y="10" width="1340" height="450"/><g stroke="#999" stroke-width="1"><line x1="10" y1="30" x2="24" y2="30"/><line x1="30" y1="10" x2="30" y2="24"/><line x1="1350" y1="30" x2="1336" y2="30"/><line x1="1330" y1="10" x2="1330" y2="24"/></g><rect class="boxmajor" x="70" y="110" width="240" height="84"/><text class="lbl" x="190" y="150" text-anchor="middle">DETECT</text><text class="tag" x="190" y="172" text-anchor="middle">THE SYSTEM, NOT THE CLIENT</text><rect class="boxmajor" x="370" y="110" width="240" height="84"/><text class="lbl" x="490" y="150" text-anchor="middle">CONTAIN</text><text class="tag" x="490" y="172" text-anchor="middle">HALT OR REVERSE</text><path class="wire" d="M310,152 L370,152"/><rect class="boxmajor" x="670" y="110" width="240" height="84"/><text class="lbl" x="790" y="150" text-anchor="middle">REGISTER</text><text class="tag" x="790" y="172" text-anchor="middle">WHAT, WHEN, WHAT IT TOUCHED</text><path class="wire" d="M610,152 L670,152"/><path class="box" d="M1000,110 L1120,152 L1000,194 L880,152 Z" fill="#fff" stroke="#1a1a1a" stroke-width="1.2"/><text class="lbl" x="1000" y="148" text-anchor="middle">LOCAL OR</text><text class="lbl" x="1000" y="166" text-anchor="middle">GENERAL?</text><path class="wire" d="M910,152 L880,152"/><rect class="box" x="1150" y="60" width="150" height="74"/><text class="lbl2" x="1225" y="92" text-anchor="middle">THIS CELL</text><text class="tag" x="1225" y="112" text-anchor="middle">REPAIRED</text><rect class="boxmajor" x="1150" y="180" width="150" height="74"/><text class="lbl2" x="1225" y="206" text-anchor="middle">EVERY CELL</text><text class="tag" x="1225" y="226" text-anchor="middle">BRIEF AMENDED</text><text class="tag" x="1225" y="242" text-anchor="middle">OF THAT CLASS</text><path class="wire" d="M1120,140 C1140,120 1140,100 1150,97"/><path class="jroute" d="M1120,164 C1140,190 1140,210 1150,217"/><path class="jroute" d="M1225,254 C1225,330 700,340 190,340 L190,194"/><text class="anno" x="700" y="366" text-anchor="middle">A CORRECTED CELL DOES NOT REPEAT THE FAULT, AND NEITHER DOES ANY OTHER BUILT TO THE SAME STANDARD</text><rect class="box" x="70" y="392" width="240" height="54"/><text class="lbl2" x="190" y="424" text-anchor="middle">STOP EVERYTHING</text><text class="anno" x="330" y="424" text-anchor="start">ONE ACTION, HELD BY THE CLIENT, AT ANY TIME</text></svg></div>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 08 · EVERY INSTALLATION IS BUILT FOR THE BUSINESS IT IS INSTALLED IN</div>
-  <h2>What is standardised here is not the workflow. It is the method.</h2>
-  <div class="prose"><p>Some patterns already run inside this company and arrive shaped. Others are built specifically to a client's seams, because a business has systems and handovers that ours does not and a workflow that ignores them is decoration. Both are built to the same anatomy, briefed to the same standard, verified by the same separate process and recorded in the same way.</p>
-<p>Reliability does not come from having built the identical thing before. It comes from the architecture, and the architecture is the same on the first build as on the hundredth: one job per agent, a written standard, an independent check, a full record, and a defined point where the work leaves the machine.</p>
-<p><b>Nothing goes live on a guess.</b> Every cell runs against real data with sending disabled until it holds the standard, and it is released by a person who has seen it hold. A client's customers are never the test.</p>
-<p>We state which parts of an installation are patterns already running and which are built to your operation, because it determines scope, timeline and price. It does not determine whether they work. That is settled before anything is switched on.</p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 09 · LIMITATIONS</div>
-  <h2>Three, stated because knowing them is what makes the rest reliable.</h2>
-  <div class="prose"><p><b>A cell does one job.</b> It is not a mind for hire. It does not decide what the business should be, and it will not answer a question the brief did not anticipate. Its narrowness is the source of its reliability.</p>
-<p><b>Nothing here holds a relationship.</b> Trust between people, a difficult conversation, a judgement with someone's livelihood in it. These are not automation problems and we do not treat them as such.</p>
-<p><b>Automation of a broken process yields a faster broken process.</b> Where the audit finds the fault is in the process rather than the execution, we say so, and we fix the process or we do not install.</p></div>
-</section>
-<section data-rv style="padding:0 0 70px">
-  <div class="secnum">§ 10 · CONTACT</div>
-  <h2>Answered by a person.</h2>
-  <div class="prose"><p>Questions, concerns and complaints go to <a href="mailto:bailey@daelixai.com" style="color:#000;border-bottom:1px solid #c9c9c9">bailey@daelixai.com</a> and are answered by a person.</p></div>
-</section>
-
-  <section data-rv style="padding:0 0 40px">
-    <div class="secnum">§ 11 · THE STANDARD</div>
-    <h2>What we hold to, in writing.</h2>
-    <div class="laws">
-<div class="lawrow"><div class="lawcode">01</div><p><b>Every number comes from inside your business.</b> Every figure we state about your business was measured inside it. Published work may be cited, with its source named. Nothing else counts as evidence.</p></div>
-<div class="lawrow"><div class="lawcode">02</div><p><b>We promise the record, not perfection.</b> We promise the record: every action logged, every output judged by something that did not produce it.</p></div>
-<div class="lawrow"><div class="lawcode">03</div><p><b>The work holds the client, not the paperwork.</b> The running arrangement ends on thirty days&rsquo; notice, no penalty. Completed installation work is paid on acceptance.</p></div>
-<div class="lawrow"><div class="lawcode">04</div><p><b>Every price is written before it is agreed.</b> A range in conversation. A binding quotation in writing within twenty-four hours.</p></div>
-<div class="lawrow"><div class="lawcode">05</div><p><b>Agency is transferred, not assumed.</b> Earned per workflow, on recorded evidence, and revocable in one action. The record is yours, and the consequence has a name on it.</p></div>
-    </div>
-    <div class="ver">DAELIX AI · UNITED KINGDOM</div>
-  </section>
+<div class="wide">
+  <header class="hero" style="padding-top:170px;margin-bottom:0;border-bottom:0" data-rv>
+    <div class="kicker">DAELIX AI · GOVERNANCE</div>
+    <h1 class="big">The standard you can hold us to.</h1>
+    <p class="standfirst">Automation is usually bought on trust. We would rather you bought it on terms. These are ours, and they apply to every installation, whatever its size.</p>
+  </header>
+<div class="pledge"><div data-rv><h3>You decide what runs on its own.</h3><p>Your team approves the work at first. A task is released only when you release it, on recorded evidence, and you can take it back in one action.</p></div><div data-rv><h3>Some decisions never leave a person.</h3><p>Client advice, regulated decisions and anything involving money stay with a named person in your firm. If something was not agreed in advance, it stops and comes to you.</p></div><div data-rv><h3>Nothing checks its own work.</h3><p>Every piece of work is examined independently of whatever produced it, against the standard agreed with you.</p></div><div data-rv><h3>Everything is recorded.</h3><p>What was done, when, and with what result. You can read the record without asking us, and if you leave, it goes with you.</p></div><div data-rv><h3>You can stop it.</h3><p>One action halts the system. Thirty days&rsquo; notice ends the monthly service, with no penalty.</p></div><div data-rv><h3>Every price is written before it is agreed.</h3><p>You receive a binding quotation in writing within twenty-four hours of your diagnosis.</p></div></div>
 </div>
-
+<div class="band"><div class="wide" data-rv>
+  <h2>A governed system, engineered in code and built on our own research.</h2>
+  <p>Behind these commitments is a proprietary, multi-layered architecture. Specialist layers carry out the work, each with a defined responsibility and a persistent memory to draw on. It is tested before release and held to the same standard in our own company.</p>
+  <p>We do not publish how it is built. We discuss the technical detail with clients under a confidentiality agreement.</p>
+</div></div>
+<div class="wide">
+  <div class="sec" data-rv>
+    <div class="secnum">YOUR DATA</div>
+    <h2>The least access that lets the work happen.</h2>
+    <div class="two" style="margin-top:34px">
+      <div><h3>What we can reach</h3><p>Only the systems named in your agreement, at the lowest permission that does the job. You can withdraw access at any time, without giving us notice.</p></div>
+      <div><h3>Where it goes</h3><p>A data processing agreement comes with every installation. It names each provider that handles your data, and where it is processed and stored, before you sign.</p></div>
+      <div><h3>What we never do</h3><p>We never sell your data, and we never use it to build anything for another client.</p></div>
+      <div><h3>How long it is kept</h3><p>Retention is set for each installation and stated in writing.</p></div>
+    </div>
+  </div>
+  <div class="sec" data-rv>
+    <div class="secnum">WHEN SOMETHING GOES WRONG</div>
+    <h2>It stops first. Then you hear from us.</h2>
+    <div class="prose"><p>No system is perfect, and we do not promise one. When a fault is found, the affected work halts instead of carrying on. You are told what happened, what it touched and what has changed as a result.</p><p>Every fault is recorded. If it could happen elsewhere, the standard itself is corrected, and the work is tested again before it resumes.</p></div>
+  </div>
+  <div class="sec" data-rv>
+    <div class="secnum">WHERE WE SAY NO</div>
+    <h2>Not everything should be automated.</h2>
+    <div class="prose"><p><b>We do not automate judgement.</b> A difficult conversation, or a decision with someone&rsquo;s livelihood in it, belongs to a person.</p><p><b>We do not automate a broken process.</b> It would only break faster. If the process is the problem, we will tell you.</p><p><b>We do not install what we cannot stand behind.</b> If the diagnosis finds nothing worth building, it will say so.</p></div>
+  </div>
+  <div class="sec" data-rv>
+    <div class="secnum">QUESTIONS</div>
+    <h2>Ask the person responsible.</h2>
+    <div class="prose"><p>Bailey Booth, Director, answers for this standard. Questions, concerns and complaints go to <a href="mailto:bailey@daelixai.com" style="border-bottom:1px solid #000">bailey@daelixai.com</a>.</p></div>
+    <div class="btns"><a class="btn" href="/#call">BOOK THE DIAGNOSIS</a><a class="btn alt" href="/doctrine.html">READ THE DOCTRINE</a></div>
+  </div>
+</div>
 <footer>
   <div class="fin">
     <div>DAELIX AI LTD · REGISTERED IN ENGLAND AND WALES · COMPANY NO. 17565008<br>REGISTERED OFFICE: FIRST FLOOR, SWAN BUILDINGS, 20 SWAN STREET, MANCHESTER M4 5JW</div>
@@ -181,10 +221,10 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
     <div>DAELIXAI.COM · MMXXVI</div>
   </div>
 </footer>
-
 <script>
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
 document.querySelectorAll('[data-rv]').forEach(function(el){io.observe(el)});
+
 </script>
 </body>
 </html>

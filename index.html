@@ -120,6 +120,24 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
 .ticks li{font-size:16px;line-height:1.7;color:#242424;font-weight:330;padding:10px 0 10px 26px;border-bottom:1px solid #eee;position:relative}
 .ticks li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:1px;background:#000}
 @media (max-width:760px){.pt th,.pt td{padding:13px 12px}.pt td.p{white-space:normal}}
+
+.herotop{max-width:1240px;margin:0 auto;padding:0 34px}
+.hero.split{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(36px,4.5vw,72px);align-items:center;padding:140px 0 80px}
+.hero.split .standfirst{font-size:17px;line-height:1.7;margin-top:28px}
+.hero.split .btns{margin-top:32px}
+.gate{margin:0;min-width:0}
+.gateview{position:relative;height:clamp(330px,46vh,440px)}
+.gateview canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gline{font-size:19px;line-height:1.45;font-weight:500;color:#000;margin:22px 0 16px}
+.gsw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #000}
+.gsw button{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;line-height:1.45;min-height:52px;padding:9px 8px;background:#fff;color:#000;border:0;border-left:1px solid #000;cursor:pointer;transition:background .2s,color .2s}
+.gsw button:first-child{border-left:0}
+.gsw button:hover{background:#f3f3f3}
+.gsw button[aria-pressed=true]{background:#000;color:#fff}
+.gsw button:focus-visible{outline:2px solid #000;outline-offset:3px}
+.gsay{font-size:15.5px;line-height:1.6;color:#242424;font-weight:350;margin-top:14px;min-height:3.2em}
+@media (max-width:980px){.hero.split{grid-template-columns:minmax(0,1fr);padding:150px 0 70px;gap:44px}.gateview{height:330px}.gline{max-width:none}}
+@media (max-width:760px){.herotop{padding:0 20px}.hero.split{padding:120px 0 56px}.gateview{height:290px}}
 </style>
 </head>
 <body>
@@ -134,9 +152,10 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
   </a>
   <a href="/prices.html" style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.28em;color:#606060" class="hov0">PRICES</a>
 </nav>
-<div class="wrap">
-  <div class="hero" data-rv>
-    <div class="kicker">DAELIX AI · INTELLIGENCE, GIVEN A BODY.</div>
+<div class="herotop">
+  <div class="hero split" data-rv>
+    <div>
+    <div class="kicker"><span style="color:#000">DAELIX AI · INTELLIGENCE, GIVEN A BODY.</span></div>
     <h1 class="masthead" style="max-width:20ch">We take the operational load off your people, so the firm grows without hiring.</h1>
     <p class="standfirst">DAELIX AI installs and runs a governed multi-agent system across your firm: the chasing, re-keying, checking, filing and reporting that eat your team&rsquo;s week, run end to end. <b style="font-weight:600;color:#000">Autonomy you control: your team approves at first, then switches each task to run on its own once it has proved itself.</b></p>
     <p class="note" style="margin-top:22px">FOR FIRMS AND ORGANISATIONS OF 5 TO 500 PEOPLE: PROFESSIONAL SERVICES, PROPERTY, HEALTHCARE AND CLINICS, RECRUITMENT, TRADES AND CONSTRUCTION, HOSPITALITY, EDUCATION AND TRAINING.</p>
@@ -146,7 +165,22 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
       <a class="btn alt" href="https://calendar.app.google/ZLpCioMU5e4295Zr7" target="_blank" rel="noopener">BOOK A 20-MINUTE CALL</a>
       <a class="btn alt" href="/prices.html">SEE THE PRICES</a>
     </div>
+    </div>
+    <figure class="gate">
+      <div class="gateview"><canvas id="gate" role="img" aria-label="Work moves towards a gate. Some passes through and runs on its own. The rest waits for your approval."></canvas></div>
+      <figcaption>
+        <p class="gline">Autonomy is an option. You choose it, task by task.</p>
+        <div class="gsw" role="group" aria-label="Choose how much runs on its own">
+          <button type="button" data-m="0" aria-pressed="false">ASK ME FIRST</button>
+          <button type="button" data-m="1" aria-pressed="true">ASK ME ABOUT SOME</button>
+          <button type="button" data-m="2" aria-pressed="false">RUN ON ITS OWN</button>
+        </div>
+        <p class="gsay" id="gsay" aria-live="polite">Routine work runs. Anything that matters waits for you.</p>
+      </figcaption>
+    </figure>
   </div>
+</div>
+<div class="wrap">
 
   <section data-rv style="margin-bottom:90px">
     <div class="secnum">§ 01 · THE PROBLEM</div>
@@ -187,10 +221,12 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
     <div class="secnum">§ 04 · AUTONOMY YOU CONTROL</div>
     <h2>You decide how much it does on its own.</h2>
     <div class="laws">
-      <div class="lawrow"><div class="lawcode">GOVERNED</div><p><b>A governed multi-agent system.</b> An orchestrator, specialist agents and an independent audit layer, with shared memory. Nothing checks its own work.</p></div>
+      <div class="lawrow"><div class="lawcode">GOVERNED</div><p><b>A governed, multi-layered AI system.</b> Specialist layers, each with a defined responsibility, work together and draw on a persistent memory. Its limits are agreed in writing before it starts, and nothing checks its own work.</p></div>
+      <div class="lawrow"><div class="lawcode">ENGINEERED</div><p><b>Proprietary, and built on our own research.</b> The architecture is engineered in code, informed by our internal research and tested before release. How it is built stays confidential.</p></div>
       <div class="lawrow"><div class="lawcode">CONTROL</div><p><b>Autonomy you control.</b> Start with approval on everything, then release tasks to run on their own as they prove themselves. Take any task back in one action. Client advice, regulated decisions and money always stay with a person.</p></div>
       <div class="lawrow"><div class="lawcode">RECORD</div><p><b>A full audit trail.</b> Every action is recorded and can be checked by you. If you leave, the record goes with you.</p></div>
-      <div class="lawrow"><div class="lawcode">SERVICE</div><p><b>Service-as-software.</b> DAELIX installs it and runs it. Engineered in code: an orchestration layer routes each task to the model best suited to it, with tool use, structured outputs, automated evaluation and rules enforced in code.</p></div>
+      <div class="lawrow"><div class="lawcode">PROOF</div><p><b>We run it on ourselves first.</b> Our own work is held to the standard we install, and it has been stopped when it was not good enough. What it does for you is always yours to see.</p></div>
+      <div class="lawrow"><div class="lawcode">SERVICE</div><p><b>Installed and run for you.</b> There is no new tool to learn and no one to hire. You see the work, and we look after everything behind it.</p></div>
     </div>
   </section>
 
@@ -202,7 +238,7 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
       <tr class="lead"><td><b>Architectural Diagnosis</b>A written blueprint of how your firm runs</td><td class="p">&pound;250 fixed</td><td class="p">None</td></tr>
       <tr><td><b>Reception Engine</b>Enquiries answered and chased</td><td class="p">&pound;2,500</td><td class="p">&pound;350</td></tr>
       <tr><td><b>Firm Engine</b>Reception, back office and content, independently audited</td><td class="p">&pound;6,000</td><td class="p">&pound;750</td></tr>
-      <tr><td><b>Full Operating System</b>A governed multi-agent system across the firm<span class="sz">UP TO 25 STAFF</span></td><td class="p">from &pound;12,000</td><td class="p">from &pound;1,500</td></tr>
+      <tr><td><b>Full Operating System</b>A governed, multi-layered AI system across the firm<span class="sz">UP TO 25 STAFF</span></td><td class="p">from &pound;12,000</td><td class="p">from &pound;1,500</td></tr>
     </table>
     <p class="note">NO VAT IS ADDED. LARGER FIRMS AND THE FULL TERMS: <a href="/prices.html" style="color:#000;border-bottom:1px solid #c9c9c9">THE PRICE LIST</a></p>
   </section>
@@ -222,7 +258,7 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
     <div class="secnum">§ 07 · START</div>
     <h2>Find out how automation can take the load off your people.</h2>
     <div class="prose">
-      <p>Book the Architectural Diagnosis: &pound;250, fixed, and credited in full if you go ahead. Leave your details and Bailey Booth, Director, will reply in writing within one working day.</p>
+      <p>Book the Architectural Diagnosis: &pound;250, fixed, and credited in full if you go ahead within thirty days. Leave your details and Bailey Booth, Director, will reply in writing within one working day.</p>
     </div>
     <div class="btns" style="margin-top:26px"><a class="btn" href="https://calendar.app.google/ZLpCioMU5e4295Zr7" target="_blank" rel="noopener">BOOK A 20-MINUTE CALL</a><a class="btn alt" href="tel:+447599962339">CALL 07599 962339</a></div>
     <form id="callform" class="f" action="#">
@@ -236,7 +272,7 @@ footer{border-top:1px solid #e6e6e6;margin-top:110px;padding:80px 34px 60px}
       <p id="callerr">THAT DID NOT SEND. WRITE TO AUDIT@DAELIXAI.COM AND IT REACHES THE SAME DESK.</p>
     </form>
     <p id="callok">Received and recorded. Bailey will reply in writing within one working day.</p>
-    <div class="ver">OR CALL BAILEY ON <a href="tel:+447599962339" style="color:#000;border-bottom:1px solid #c9c9c9">07599 962339</a><br>OR WRITE TO <a href="mailto:bailey@daelixai.com" style="color:#000;border-bottom:1px solid #c9c9c9">BAILEY@DAELIXAI.COM</a><br>DAELIX AI · INTELLIGENCE, GIVEN A BODY. · MMXXVI</div>
+    <div class="ver">OR CALL BAILEY ON <a href="tel:+447599962339" style="color:#000;border-bottom:1px solid #c9c9c9">07599 962339</a><br>OR WRITE TO <a href="mailto:bailey@daelixai.com" style="color:#000;border-bottom:1px solid #c9c9c9">BAILEY@DAELIXAI.COM</a><br><span style="color:#000">DAELIX AI · INTELLIGENCE, GIVEN A BODY.</span> · MMXXVI</div>
   </section>
 </div>
 <footer>
@@ -256,6 +292,62 @@ fetch('https://daelix-hooks.baileyfounder.workers.dev/',{method:'POST',headers:{
 .then(function(r){return r.ok?r.json():Promise.reject(r.status)})
 .then(function(j){if(!j||!j.ok)return Promise.reject('rejected');f.style.display='none';ok.style.display='block';})
 .catch(function(){er.style.display='block';b.disabled=false;});});})();
+
+/* The gate: work arrives, and either runs on its own or waits for approval. */
+(function(){
+var cv=document.getElementById('gate');if(!cv)return;
+var c=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var MODES=[{open:.035,run:0,say:'Nothing goes out until you approve it.'},
+           {open:.17,run:.58,say:'Routine work runs. Anything that matters waits for you.'},
+           {open:.50,run:.93,say:'Proven work runs by itself. Only the exceptions reach you.'}];
+var mode=1,open=MODES[1].open,W=0,H=0,GX=0,T=30,B=0,mid=0,work=[],held=[],vis=true,raf=0,tick=0;
+function ink(a){return 'rgba(10,10,10,'+a+')'}
+function half(){return (B-T)*open/2}
+function route(p){p.run=Math.random()<MODES[mode].run;var h=(B-T)*MODES[mode].open/2;
+  if(p.run)p.ty=mid+(Math.random()*2-1)*h*.72;
+  else{var top=Math.random()<.5,room=(B-T)/2-h-10;p.ty=top?mid-h-8-Math.random()*room:mid+h+8+Math.random()*room}}
+function spawn(x){var p={x:x===undefined?-6:x,y:T+Math.random()*(B-T),v:.9+Math.random()*1.1,t:[],s:0};route(p);work.push(p)}
+function size(){var r=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;c.setTransform(r,0,0,r,0,0);
+  GX=Math.round(W*.66);B=H-34;mid=(T+B)/2;work=[];held=[];
+  for(var i=0;i<Math.round(W/9);i++)spawn(Math.random()*GX*.9);
+  for(var k=0;k<(still?420:260);k++)step();draw()}
+function step(){
+  tick++;open+=(MODES[mode].open-open)*.06;
+  if(Math.random()<W/2100)spawn();
+  var h=half();
+  for(var i=work.length-1;i>=0;i--){var p=work[i];
+    if(p.s===0){p.x+=p.v;var left=Math.max(GX-p.x,1);p.y+=(p.ty-p.y)*Math.min(1,p.v*2.2/left);
+      if(p.x>=GX-4){if(p.run&&Math.abs(p.y-mid)<h){p.s=2;p.v=2.4}else{p.s=1;held.push({y:p.y,x:GX-5-Math.random()*13,a:.85});work.splice(i,1);continue}}}
+    else if(p.s===3){p.y+=(mid-p.y)*.09;p.x+=(GX-12-p.x)*.12;if(Math.abs(p.y-mid)<1.5){p.s=2;p.v=2.4}}
+    else{p.x+=p.v;p.y+=(mid-p.y)*.05}
+    p.t.push(p.x,p.y);if(p.t.length>22)p.t.splice(0,2);
+    if(p.x>W+20)work.splice(i,1)}
+  /* now and then, one held item is approved and let through */
+  if(tick%(mode===0?70:130)===0&&held.length>4){var q=held.splice(Math.floor(Math.random()*held.length),1)[0];work.push({x:q.x,y:q.y,v:2.4,t:[],s:3})}
+  var cap=mode===2?26:110;if(held.length>cap)held.splice(0,held.length-cap);
+  for(var j=held.length-1;j>=0;j--){var u=held[j];if(Math.abs(u.y-mid)<h+4){held.splice(j,1)}}}
+function draw(){
+  c.clearRect(0,0,W,H);var h=half();
+  c.strokeStyle=ink(.85);c.lineWidth=1.4;c.beginPath();c.moveTo(GX,T-6);c.lineTo(GX,mid-h);c.moveTo(GX,mid+h);c.lineTo(GX,B+6);c.stroke();
+  c.lineWidth=2.4;c.beginPath();c.moveTo(GX-9,mid-h);c.lineTo(GX+9,mid-h);c.moveTo(GX-9,mid+h);c.lineTo(GX+9,mid+h);c.stroke();
+  held.forEach(function(q){c.fillStyle=ink(q.a);c.fillRect(q.x-2.5,q.y-1,5,2)});
+  work.forEach(function(p){var n=p.t.length/2,go=p.s>=2;
+    for(var k=1;k<n;k++){c.strokeStyle=ink((go?.6:.28)*k/n);c.lineWidth=go?1.5:1;c.beginPath();c.moveTo(p.t[k*2-2],p.t[k*2-1]);c.lineTo(p.t[k*2],p.t[k*2+1]);c.stroke()}
+    c.fillStyle=ink(go?1:.6);if(go)c.fillRect(p.x-5,p.y-1.2,10,2.4);else c.fillRect(p.x-1.6,p.y-1.6,3.2,3.2)});
+  c.font='500 11px "IBM Plex Mono",monospace';c.fillStyle='#333';
+  var a='RUNS ON ITS OWN',b='ASKS YOU FIRST';
+  c.textAlign='right';c.fillText(b,GX-26,H-8);
+  c.textAlign='left';if(mode===0)c.fillText('APPROVED BY YOU',GX+16,mid-22);else c.fillText(a,GX+16,mid-h-10)}
+function loop(){raf=0;if(!vis)return;step();draw();raf=requestAnimationFrame(loop)}
+function go(){if(!still&&!raf&&vis)raf=requestAnimationFrame(loop)}
+document.querySelectorAll('.gsw button').forEach(function(b){b.addEventListener('click',function(){
+  mode=+b.dataset.m;document.querySelectorAll('.gsw button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  document.getElementById('gsay').textContent=MODES[mode].say;
+  work.forEach(function(p){if(p.s===0)route(p)});if(still){work=[];held=[];open=MODES[mode].open;for(var k=0;k<420;k++)step();draw()}})});
+var lw=0;new ResizeObserver(function(){if(cv.clientWidth!==lw){lw=cv.clientWidth;size()}}).observe(cv);
+new IntersectionObserver(function(e){vis=e[0].isIntersecting;go()}).observe(cv);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+})();
 </script>
 </body>
 </html>
